@@ -11,7 +11,7 @@ class PluginImpl(Plugin):
         self._manifest = PluginManifest(
             plugin_id="plugin_git_session",
             name="Git session",
-            version="0.1.0",
+            version="0.1.1",
             api_version="1.0",
             manifest_version="1.0",
             entry_point="main.PluginImpl",
